@@ -93,7 +93,7 @@ bruh cat       watching
 
 ### `> DIRECT_UPLINK.exe`
 
-[email](mailto:davilkusgames@gmail.com) ·
+[email](mailto:mikhail@davilkusgames.com) ·
 [telegram](https://t.me/michaelmaksimov) ·
 [discord](https://discord.gg/w3zRrUgxMw) ·
 [website](https://davilkusgames.com/#contact)
