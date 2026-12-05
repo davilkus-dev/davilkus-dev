@@ -88,8 +88,6 @@ bruh cat       watching
 
 <img src="https://raw.githubusercontent.com/davilkus-dev/davilkus-dev/output/snake.svg" alt="snake eating my contributions" width="100%">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=davilkus-dev&bg_color=07090A&color=8b949e&line=39d353&point=e6edf3&area=true&area_color=39d353&hide_border=true&hide_title=true" alt="activity graph" width="100%">
-
 ### `> DIRECT_UPLINK.exe`
 
 [email](mailto:mikhail@davilkusgames.com) ·
