@@ -12,7 +12,7 @@
   </a>
 
   <p>
-     19 y/o • He/Him • 🇷🇺 Moscow, Russia
+     19 y/o • He/Him • Niš, Serbia
   </p>
 
   <p>
