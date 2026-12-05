@@ -64,11 +64,10 @@ On the side I poke at low-level stuff, networking and graphics programming becau
 
 ### `> DEV_LOG.txt`
 
-<!-- YOUTUBE:START -->
-- [Backrooms Online: Multiplayer with Friends | Teaser Trailer (Web game)](https://www.youtube.com/watch?v=TLrzmQ7hOfM)
-- [Exit the Backrooms: Level 94 OST — Momentary by BurgerKerman (Pause Music)](https://www.youtube.com/watch?v=ClDL_p5nE7w)
-- [Exit the Backrooms: Level 94 OST — Ice Cream by BurgerKerman (Van Music Loop)](https://www.youtube.com/watch?v=dPCX4ExfYlY)
-- [Exit the Backrooms: Level 94 OST — Ending by BurgerKerman (Bad Ending)](https://www.youtube.com/watch?v=UYv7WjSXOO8)
+<!-- YOUTUBE:START -->- [Backrooms Online: Multiplayer with Friends | Teaser Trailer &lpar;Web game&rpar;](https://www.youtube.com/watch?v=TLrzmQ7hOfM) 
+- [Exit the Backrooms: Level 94 OST — Momentary by BurgerKerman &lpar;Pause Music&rpar;](https://www.youtube.com/watch?v=ClDL_p5nE7w) 
+- [Exit the Backrooms: Level 94 OST — Ice Cream by BurgerKerman &lpar;Van Music Loop&rpar;](https://www.youtube.com/watch?v=dPCX4ExfYlY) 
+- [Exit the Backrooms: Level 94 OST — Ending by BurgerKerman &lpar;Bad Ending&rpar;](https://www.youtube.com/watch?v=UYv7WjSXOO8) 
 <!-- YOUTUBE:END -->
 
 <sub>auto-pulled from our YouTube every day</sub>
